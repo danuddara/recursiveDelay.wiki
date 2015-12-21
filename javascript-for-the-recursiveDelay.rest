@@ -1,4 +1,4 @@
-<code>
+
 
 <html>
 <head>
@@ -78,4 +78,3 @@ $(function() {
 <div><input type="button" value="download" class="btn" /></div>
 </body>
 </html>
-</code>
