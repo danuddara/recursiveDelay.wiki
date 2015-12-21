@@ -33,7 +33,7 @@ This will delay the button click for the user. In a case where there are downloa
 				return "";
 			  }
 			  var x = 1000; //global variable timer 
-
+                         
 			  function checkCookie() {/*handling the time delay with cookies*/
 
 				var countdelay = getCookie("delay");
@@ -48,6 +48,17 @@ This will delay the button click for the user. In a case where there are downloa
 				  }
 				}
 			  }
+                          function resetTimer()
+                          {
+
+                           console.log("reset");
+                         setTimeout( function() { x=1000; resetTimer(); }, 10000);
+
+
+
+                           }
+  
+                           resetTimer();//reset the timer within time frames
 			  checkCookie();
 			  $(".btn").click(function() {
 
