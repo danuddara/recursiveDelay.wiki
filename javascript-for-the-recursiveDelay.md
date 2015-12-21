@@ -1,4 +1,4 @@
- edit this here and see a working example https://jsfiddle.net/rqe5y5a9/27/embedded/result/
+see a working example https://jsfiddle.net/rqe5y5a9/27/embedded/result/
 
 written to slow done the process of button click one after the other,
 This will delay the button click for the user. In a case where there are download buttons and we do consider delaying it, you can have this as a   temporary solution to prevent scraping the site. 
